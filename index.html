@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulari</title>
+    <link rel="stylesheet" href="estils.css">
+</head>
+<body id="pagina-formulari">
+
+    <nav class="navbar">
+        <a href="index.html">Formulari</a>
+        <a href="interaccio.html">Interactivitat</a>
+    </nav>
+
+    <div class="contenidor-principal">
+        <h1>Formulari de Registre</h1>
+        <form action="#" method="post" class="formulari-flex">
+
+            <fieldset>
+                <legend>Dades Personals i Contacte</legend>
+
+                <label for="nom">Nom complet</label>
+                <input type="text" id="nom" name="nom" required 
+                       pattern="[A-Za-z]{3,}\s[A-Za-z]{3,}" 
+                       title="Ha de contenir nom i cognom (mínim 3 lletres cadascun), separats per un espai."
+                       class="input-text">
+
+                <label for="email">Correu electrònic</label>
+                <input type="email" id="email" name="email" required class="input-email">
+
+                <label for="telefon">Telèfon</label>
+                <input type="tel" id="telefon" name="telefon" 
+                       pattern="(\+34)?[0-9]{9}" 
+                       title="Format: 9 dígits o +34 seguit de 9 dígits."
+                       class="input-tel">
+                
+                <label for="edat">Edat</label>
+                <input type="number" id="edat" name="edat" min="18" max="99" step="1" class="input-number">
+
+                <label for="dataNaixement">Data de naixement</label>
+                <input type="date" id="dataNaixement" name="dataNaixement" class="input-date">
+
+                <label for="franjaHoraria">Franja Horària</label>
+                <input type="time" id="franjaHoraria" name="franjaHoraria" class="input-time">
+
+            </fieldset>
+
+            <fieldset>
+                <legend>Preferències i Altres Dades</legend>
+
+                <label for="colorPreferit">Color preferit</label>
+                <input type="color" id="colorPreferit" name="colorPreferit" class="input-color">
+
+                <label for="satisfaccio">Control lliscant (Satisfacció)</label>
+                <input type="range" id="satisfaccio" name="satisfaccio" min="0" max="100" value="50" class="input-range">
+                
+                <label for="pais">País</label>
+                <select id="pais" name="pais" class="input-select">
+                    <option value="" disabled selected>Selecciona un país</option>
+                    <option value="es">Espanya</option>
+                    <option value="fr">França</option>
+                    <option value="al">Alemanya</option>
+                </select>
+
+                <label for="comentaris">Comentaris</label>
+                <textarea id="comentaris" name="comentaris" rows="4" class="input-textarea"></textarea>
+
+            </fieldset>
+
+            <fieldset>
+                <legend>Nivell d’Estudis (Radio)</legend>
+                <div class="grup-radio">
+                    <input type="radio" id="sense" name="estudis" value="sense" required>
+                    <label for="sense" class="label-radio">Sense estudis</label>
+
+                    <input type="radio" id="eso" name="estudis" value="eso">
+                    <label for="eso" class="label-radio">ESO</label>
+
+                    <input type="radio" id="universitat" name="estudis" value="universitat">
+                    <label for="universitat" class="label-radio">Universitat</label>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Aficions (Checkbox)</legend>
+                <div class="grup-checkbox">
+                    <input type="checkbox" id="lectura" name="aficions" value="lectura">
+                    <label for="lectura" class="label-checkbox">Lectura</label>
+
+                    <input type="checkbox" id="esports" name="aficions" value="esports">
+                    <label for="esports" class="label-checkbox">Esports</label>
+
+                    <input type="checkbox" id="cuina" name="aficions" value="cuina">
+                    <label for="cuina" class="label-checkbox">Cuina</label>
+                </div>
+            </fieldset>
+
+            <div class="grup-botons">
+                <input type="submit" value="Enviar Dades">
+                <input type="reset" value="Esborrar Formulari">
+            </div>
+
+        </form>
+    </div>
+    
+</body>
+</html>
