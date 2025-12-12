@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactivitat</title>
+    <link rel="stylesheet" href="estils.css">
+</head>
+<body id="pagina-interaccio">
+    
+    <nav class="navbar">
+        <a href="index.html">Formulari</a>
+        <a href="interaccio.html">Interactivitat</a>
+    </nav>
+
+    <div class="contenidor-principal">
+        <h1>Interactivitat CSS</h1>
+
+        <section class="seccio-interaccio">
+            <h2>Botó Alternador</h2>
+            <div class="toggle-container">
+                <p>Estat de la Wifi:</p>
+                <input type="checkbox" id="wifi" class="toggle-input" hidden>
+                <label for="wifi" class="toggle-label">
+                    <span class="toggle"></span>
+                </label>
+            </div>
+            </section>
+
+        <section class="seccio-interaccio">
+            <h2>Pestanyes</h2>
+            <div class="tabs-container">
+                
+                <input type="radio" name="tab" id="tab1" class="tab-input" hidden checked>
+                <label for="tab1" class="tab-label">Pestanya 1</label>
+
+                <input type="radio" name="tab" id="tab2" class="tab-input" hidden>
+                <label for="tab2" class="tab-label">Pestanya 2</label>
+                
+                <input type="radio" name="tab" id="tab3" class="tab-input" hidden>
+                <label for="tab3" class="tab-label">Pestanya 3</label>
+
+                <div class="tabs-content">
+                    <div class="content-1">Contingut de la Pestanya 1</div>
+                    <div class="content-2">Contingut de la Pestanya 2</div>
+                    <div class="content-3">Contingut de la Pestanya 3</div>
+                </div>
+            </div>
+            </section>
+
+        <section class="seccio-interaccio">
+            <h2>Panell Opcions</h2>
+            <div class="panel-opcions">
+                
+                <div class="opcions-control">
+                    <input type="radio" name="opcio-extra" id="opc-a" class="opc-radio" hidden checked>
+                    <label for="opc-a" class="opc-label">Opció 1</label>
+
+                    <input type="radio" name="opcio-extra" id="opc-b" class="opc-radio" hidden>
+                    <label for="opc-b" class="opc-label">Opció 2</label>
+                </div>
+
+                <div class="opcions-contingut">
+                    <div id="contingut-a" class="contingut-extra">
+                        <h3>Opció 1</h3>
+                        <p>Mostra l'opció 1 seleccionada</p>
+                    </div>
+
+                    <div id="contingut-b" class="contingut-extra">
+                        <h3>Opció 2</h3>
+                        <p>Mostra l'opció 2 seleccionada.</p>
+                    </div>
+                </div>
+            </div>
+            </section>
+
+    </div>
+
+</body>
+</html>
